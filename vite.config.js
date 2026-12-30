@@ -16,6 +16,7 @@ export default defineConfig({
         updatePassword: resolve(__dirname, "update-password.html"),
         contact: resolve(__dirname, "contact.html"),
         deleteAccount: resolve(__dirname, "delete-account.html"),
+        csae: resolve(__dirname, "csae.html"),
       },
     },
   },
